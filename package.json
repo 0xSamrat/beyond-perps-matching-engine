@@ -1,0 +1,40 @@
+{
+  "name": "beyond-perps-matching-engine",
+  "version": "1.0.0",
+  "description": "Off-chain matching engine for Beyond Perps protocol",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f matching-engine",
+    "docker:prod": "docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d",
+    "docker:test": "docker compose up -d && sleep 5 && curl -s http://localhost:3000/api/v1/system/health"
+  },
+  "dependencies": {
+    "@bnb-chain/greenfield-js-sdk": "^2.2.2",
+    "@fastify/cors": "^10.0.0",
+    "@fastify/websocket": "^11.0.0",
+    "@hono/node-server": "^1.19.9",
+    "@hono/zod-validator": "^0.7.6",
+    "dotenv": "^16.4.5",
+    "fastify": "^5.0.0",
+    "hono": "^4.12.3",
+    "mongodb": "^7.1.0",
+    "pino": "^9.4.0",
+    "redis": "^4.7.0",
+    "viem": "^2.21.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vitest": "^2.1.1"
+  }
+}

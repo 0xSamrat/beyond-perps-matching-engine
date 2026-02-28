@@ -1,0 +1,145 @@
+{
+  "marketId": "3",
+  "currentPrice": "1000000000000000000000",
+  "lastUpdated": 1772223669210,
+  "recentPrices": [
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222090669,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222100670,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222110670,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222120670,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222130670,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222140670,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222150671,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222160671,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222170672,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222180673,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222190674,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222200674,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222210675,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772222220675,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223553627,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223563627,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223573628,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223583627,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223593627,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223603628,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223613628,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223623629,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223633629,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223643628,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223653629,
+      "source": "oracle"
+    },
+    {
+      "price": "1000000000000000000000",
+      "timestamp": 1772223663628,
+      "source": "oracle"
+    }
+  ],
+  "stats24h": {
+    "open": "1000000000000000000000",
+    "high": "1000000000000000000000",
+    "low": "1000000000000000000000",
+    "close": "1000000000000000000000",
+    "change": "0",
+    "changeAmount": "0"
+  }
+}

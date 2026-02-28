@@ -1,0 +1,44 @@
+# ============================================================
+# Production Docker Compose Override
+# ============================================================
+# Usage: docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+# ============================================================
+
+services:
+  matching-engine:
+    # Use pre-built image from registry instead of building
+    # image: your-registry.com/beyond-perps-matching-engine:latest
+    
+    # Resource limits for production
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
+    
+    # Production logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "5"
+    
+    environment:
+      - NODE_ENV=production
+      - HOST=0.0.0.0
+      # In production, RPC_URL comes from .env file (not overridden)
+    
+    # Remove host.docker.internal mapping (not needed in production)
+    extra_hosts: []
+
+  redis:
+    # Production Redis with persistence
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
